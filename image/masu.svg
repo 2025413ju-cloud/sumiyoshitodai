@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.87 274.47">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #5c7560;
+      }
+
+      .cls-2 {
+        font-family: HGPSoeiKakugothicUB, HGPSoeiKakugothicUB;
+        font-size: 39px;
+        letter-spacing: .02em;
+      }
+
+      .cls-3 {
+        fill: #e2d8bd;
+      }
+
+      .cls-4 {
+        fill: #d8bd95;
+      }
+
+      .cls-5 {
+        fill: #e4d9c6;
+      }
+
+      .cls-6 {
+        fill: #c7b092;
+      }
+    </style>
+  </defs>
+  <g>
+    <polygon class="cls-3" points="310.19 272.98 8.23 274.47 0 92.62 317.94 91.73 310.19 272.98"/>
+    <polygon class="cls-5" points="292.89 12.16 25.12 9.76 27.97 0 290.97 2.56 292.89 12.16"/>
+    <polygon class="cls-5" points="317.94 91.98 37.3 92.87 40.77 77.43 313.27 78.26 317.94 91.98"/>
+    <polygon class="cls-5" points="37.3 92.87 0 92.48 25.12 9.76 55.93 10.04 37.3 92.87"/>
+    <polygon class="cls-5" points="313.27 78.26 274.43 78.14 259.88 11.87 292.89 11.87 313.27 78.26"/>
+    <polygon class="cls-4" points="40.91 116.39 .84 116.19 0 92.23 40.83 92.62 40.91 116.39"/>
+    <polygon class="cls-4" points="315.98 137.86 281.37 137.86 281.37 116.64 316.88 116.64 315.98 137.86"/>
+    <polygon class="cls-4" points="278.4 159.33 314.97 159.33 313.95 183.1 278.4 183.1 278.4 159.33"/>
+    <polygon class="cls-4" points="275.88 205.51 313.08 205.51 311.9 227.45 275.88 227.45 275.88 205.51"/>
+    <polygon class="cls-4" points="6.17 230.92 43.45 231.47 43.9 246.02 6.93 246.02 6.17 230.92"/>
+    <polygon class="cls-4" points="4.22 185.93 42.28 186.11 42.35 206.85 5.23 206.96 4.22 185.93"/>
+    <polygon class="cls-4" points="2.12 139.48 41.83 139.48 41.83 162.89 3.18 162.89 2.12 139.48"/>
+    <polygon class="cls-4" points="6.93 245.77 311.9 245.77 310.44 273.16 8.23 274.47 6.93 245.77"/>
+    <polygon class="cls-6" points="55.93 10.04 55.33 77.43 257.2 78.26 259.88 11.87 55.93 10.04"/>
+    <polygon class="cls-4" points="55.93 10.04 55.33 77.43 40.77 77.43 55.93 10.04"/>
+    <polygon class="cls-4" points="259.88 11.87 257.2 78.26 274.43 78.14 259.88 11.87"/>
+  </g>
+  <g>
+    <path class="cls-1" d="M244.53,165.92l-17.76-10.25c-1.08-.63-2.44.16-2.44,1.41v20.51c0,1.25,1.36,2.03,2.44,1.41l17.76-10.25c1.08-.63,1.08-2.19,0-2.82Z"/>
+    <text class="cls-2" transform="translate(90.32 180.37)"><tspan x="0" y="0">始める </tspan></text>
+  </g>
+</svg>

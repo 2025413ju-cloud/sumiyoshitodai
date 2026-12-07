@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet"  href="common/main.css">
+<title>大垣市まち歩き</title>
+</head>
+
+
+<body>
+<content>
+  <div class="logo">
+    <img src="image/logo.svg" alt="大垣市を歩こう！">
+  </div>
+
+
+    <div class="nami01">
+        <img src="image/nami01.svg" alt="ドット">
+    </div>
+
+    <div class="camera">
+        <img src="image/camera.svg" alt="カメラ">
+    </div>
+
+
+   <h1>実際に行くと新しい発見があるかも＿＿</h1> 
+
+
+<div class="content02">
+
+  <div class="image">
+
+  <a href="index.html" class="toppage-link">
+        <img class="funsui" src="image/funsui.svg" alt="自噴水">
+    </a>
+
+      <img id="im1" alt="ランダム画像">
+    </div>
+
+    <div class="reload">
+        <img src="image/push.svg" alt="更新"
+             onclick="location.reload()">
+
+
+    </div>
+
+  </div>
+
+  <div class="nami02">
+    <img src="image/nami02.svg" alt="波2">
+  </div>
+
+
+
+<script>
+var randomList=new Array(
+  "image/001.jpg", "image/002.jpg", "image/003.jpg" , "image/004.jpg" 
+  , "image/005.jpg", "image/006.jpg" , "image/007.jpg", "image/008.jpg"    );
+var num = Math.floor(Math.random() * randomList.length);
+document.getElementById("im1").src = randomList[num];
+</script>
+</content>
+</body>
+</html>

@@ -1,0 +1,325 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    background-color: #faf8eb;
+    font-family: sans-serif;
+    background-image:url(../image/nami01.svg);
+    background-repeat: no-repeat;
+    background-size:100%;
+    background-position:center 30px;
+
+}
+
+
+.logo {
+    width: 200px;
+    margin: 10px;
+}
+
+.mizumanju {
+    margin-top: 85px;
+    margin-left: 65px;
+    width: 150px;
+}
+
+.haiku {
+    margin-top: 69px;
+    margin-left: 800px;
+    width: 150px;
+}
+.moji01 {
+    position: relative;
+    top: 100px;
+    left: 8%;
+    width: 40%;
+    color: #58745f;
+}
+
+h1 {
+    font-size:30px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.moji01 p {
+    font-size:15px;
+}
+
+.photo {
+    margin-left: auto;
+    margin-right: 7%;
+    width: 38%;
+    height: 35%;
+}
+
+.photo img {
+    position: relative;
+    top: -100px;
+    display: block;
+    width: 80%;
+    height: 100%;
+    border-radius: 20px;
+    margin-left: auto;
+}
+
+.randum {
+    width: 43%;
+    margin-left: auto;
+    text-align: center;
+}
+
+.moji02 {
+    width: 100%;
+    color: #58745f;
+    margin-top: -50px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nextlink{
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.masu {
+    display: block;
+    width: 230px;
+    height: auto;
+}
+
+.bridge {
+    position: relative;
+    top: -300px;
+    width: 1000px;
+    left: -20px;
+}
+
+.moji03{
+   color: #58745f;
+   font-size: 20px;
+   font-weight: bold;
+   margin-top: 10px;
+   margin-bottom: 50px;
+   margin-left:250px;
+}
+.other {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin: 0 auto 50px;
+    list-style: none;
+}
+
+.other li {
+    text-align: center;
+}
+
+.other img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.other p {
+    color: #58745f;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.nami02 {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+@media screen and (max-width: 600px) {
+
+body {
+    background-position: center 80px;
+}
+
+.logo {
+    width: 150px;
+    }
+
+.mizumanju {
+    width: 50px;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+.haiku {
+    width: 50px;
+    margin-top: auto;
+    margin-left: 80%;
+    margin-right: auto;
+}
+
+.moji01 {
+    position: static;
+    width: 85%;
+    margin: 10px auto 20px;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+.moji01 p {
+    font-size: 8px;
+}
+
+.photo {
+    width: 85%;
+    height: auto;
+    margin: 50px auto;
+}
+
+.photo img {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.randum {
+    width: 90%;
+    margin:10px auto;
+}
+
+.moji02 {
+    font-size: 15px;
+    margin-top: 100px;
+}
+
+.masu {
+    width: 120px;
+    margin: 0 auto;
+}
+
+.bridge {
+    position: relative;
+    top: 80px;
+    width: 100%;
+    margin-left: -50px;
+}
+
+.moji03 {
+    font-size: 18px;
+    margin: 200px  auto 50px 100px;
+}
+
+.other {
+    flex-direction: column;
+    margin-right: 50px;
+    gap: 30px;
+}
+
+.other img {
+    width: 250px;
+    height: 250px; 
+}
+
+.other p {
+    font-size: 15px;
+}
+
+.nami02 {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+}
+
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    .logo {
+        width: 160px;
+    }
+
+    .mizumanju {
+        width: 120px;
+        margin-top: 60px;
+        margin-left: 5%;
+    }
+
+    .haiku {
+        width: 120px;
+        margin-top: 50px;
+        margin-left: 60%;
+    }
+
+    .moji01 {
+        top: 60px;
+        left: 5%;
+        width: 45%;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .moji01 p {
+        font-size: 14px;
+    }
+
+    .photo {
+        width: 43%;
+        margin-right: 5%;
+    }
+
+    .photo img {
+        width: 90%;
+        top: -60px;
+    }
+
+    .randum {
+        width: 45%;
+    }
+
+    .moji02 {
+        font-size: 18px;
+        margin-top: -20px;
+    }
+
+    .masu {
+        width: 190px;
+    }
+
+    .bridge {
+        width: 70%;
+        top: -150px;
+        left: -10%;
+    }
+
+    .moji03 {
+        font-size: 18px;
+        margin-left: 8%;
+        margin-bottom: 30px;
+    }
+
+    .other {
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .other li {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .other img {
+        width: 100%;
+        height: auto;
+    }
+
+    .other p {
+        font-size: 14px;
+    }
+
+    .nami02 {
+        margin-bottom: 30px;
+    }
+}

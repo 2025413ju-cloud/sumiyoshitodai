@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 341.13 398.64">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dfe3e6;
+      }
+
+      .cls-2 {
+        fill: #302f34;
+      }
+
+      .cls-3 {
+        fill: #ebede8;
+      }
+
+      .cls-4 {
+        fill: #d4d9d3;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #302f34;
+        stroke-miterlimit: 10;
+        stroke-width: 6.72px;
+      }
+    </style>
+  </defs>
+  <path class="cls-5" d="M58.69,164.45C164.41,37.25,275-17.91,315.81,10.79c37.1,26.09,25.58,127.89-22.4,238.87"/>
+  <path class="cls-2" d="M239.09,211.83h42.01c1.88,0,3.42,1.53,3.42,3.42v15.46h-48.85v-15.46c0-1.88,1.53-3.42,3.42-3.42Z" transform="translate(91.12 -75.47) rotate(19.95)"/>
+  <rect class="cls-4" x="16.66" y="197.18" width="270.09" height="163.4" rx="11.09" ry="11.09" transform="translate(104.27 -35.03) rotate(19.95)"/>
+  <rect class="cls-2" x="13.82" y="231.51" width="270.07" height="110.4" transform="translate(106.77 -33.59) rotate(19.95)"/>
+  <circle class="cls-1" cx="146.82" cy="285.97" r="63.63"/>
+  <circle class="cls-4" cx="146.82" cy="285.97" r="54.1"/>
+  <circle class="cls-2" cx="146.82" cy="285.97" r="43.07"/>
+  <rect class="cls-3" x="238.94" y="243.08" width="48.85" height="18.88" rx="3.42" ry="3.42" transform="translate(101.97 -74.71) rotate(19.95)"/>
+</svg>

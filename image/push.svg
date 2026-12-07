@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 434.97 446.68">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        font-family: HGSSoeiKakugothicUB, HGSSoeiKakugothicUB;
+        font-size: 68.14px;
+      }
+
+      .cls-2 {
+        fill: #7e9d81;
+      }
+
+      .cls-3 {
+        fill: #9e7a66;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-3" d="M317.61,446.68h-186.48c11.81-9.93,43.09-38.89,55.7-88.17,10.18-39.78,3.11-72.92-1.18-88.17h81.54c-4.7,14.61-13.16,47.81-3.69,88.17,11.61,49.47,42.85,78.59,54.11,88.17Z"/>
+    <ellipse class="cls-2" cx="224.37" cy="130.69" rx="141.09" ry="130.69"/>
+    <ellipse class="cls-2" cx="141.09" cy="227.83" rx="141.09" ry="130.69"/>
+    <ellipse class="cls-2" cx="293.88" cy="227.83" rx="141.09" ry="130.69"/>
+  </g>
+  <text class="cls-1" transform="translate(152.79 232.73)"><tspan x="0" y="0">押す</tspan></text>
+</svg>
